@@ -20,7 +20,7 @@
 
 Skill untuk Claude yang membantu menyusun makalah kuliah berbahasa Indonesia secara bertahap, dengan referensi jurnal yang dapat diverifikasi, sitasi gaya APA, dan hasil akhir berkas Word (.docx).
 
-Repositori ini berisi instruksi skill (`SKILL.md`), bukan aplikasi. Tidak ada dependensi yang perlu dipasang atau server yang perlu dijalankan.
+Repositori ini berisi instruksi skill (`SKILL.md`), berkas referensi bahasa, dan skrip pembuat .docx. Tidak ada server yang perlu dijalankan.
 
 ## Fitur
 
@@ -31,15 +31,17 @@ Repositori ini berisi instruksi skill (`SKILL.md`), bukan aplikasi. Tidak ada de
 - Izin pengguna diminta sebelum referensi web dipakai.
 - Sitasi dan daftar pustaka gaya APA, disertai tautan unduh, DOI, atau halaman resmi.
 - Pemeriksaan akhir untuk sitasi, data, tautan, format, dan nomor halaman.
+- Referensi EYD V, kata baku, kalimat efektif, singkatan, sitasi, dan pola tulisan AI.
 
 ## Struktur Repositori
 
 ```
 makalah-generator/
-├── SKILL.md
+├── readme.md
 ├── logo/
 │   └── UMPRI.png
 └── skill/
+    ├── SKILL (1).md
     ├── buat makalah/
     │   └── SKILL.md
     ├── cari referensi/
@@ -48,15 +50,29 @@ makalah-generator/
     │   ├── SKILL.md
     │   └── scripts/
     │       └── buat-docx.mjs
-    └── periksa makalah/
-        └── SKILL.md
+    ├── periksa makalah/
+    │   └── SKILL.md
+    └── refrensi/
+        ├── ejan-eyd.md
+        ├── kalimat-efektif.md
+        ├── kata-baku.md
+        ├── pola-ai.md
+        ├── singkatan.md
+        └── sitasi.md
 ```
 
-| Berkas                        | Keterangan                                                                                                        |
-| ----------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `SKILL.md`                    | Instruksi skill dengan rujukan folder `Logo` dan `buat makalh/semple`                                             |
-| `skill/buat makalah/SKILL.md` | Instruksi skill dengan rujukan folder `assets/logo` dan `assets/contoh`, dipakai pada panduan pemasangan di bawah |
-| `logo/UMPRI.png`              | Logo untuk halaman sampul                                                                                         |
+## Referensi Bahasa
+
+Dipakai oleh skill `periksa-makalah`.
+
+| Berkas                                                    | Isi                                      |
+| --------------------------------------------------------- | ---------------------------------------- |
+| [`ejan-eyd.md`](skill/refrensi/ejan-eyd.md)               | Kaidah EYD V yang sering keliru          |
+| [`kata-baku.md`](skill/refrensi/kata-baku.md)             | Kata baku menurut KBBI                   |
+| [`kalimat-efektif.md`](skill/refrensi/kalimat-efektif.md) | Penyusunan kalimat efektif               |
+| [`singkatan.md`](skill/refrensi/singkatan.md)             | Singkatan dan akronim                    |
+| [`sitasi.md`](skill/refrensi/sitasi.md)                   | Rujukan dan cara menyitir                |
+| [`pola-ai.md`](skill/refrensi/pola-ai.md)                 | Pola tulisan AI dan kalke bahasa Inggris |
 
 ## Pemasangan
 
@@ -101,6 +117,7 @@ mkdir -p ~/.claude/skills/cari-referensi ~/.claude/skills/format-makalah ~/.clau
 cp "skill/cari referensi/SKILL.md" ~/.claude/skills/cari-referensi/
 cp -r "skill/format makalah/." ~/.claude/skills/format-makalah/
 cp "skill/periksa makalah/SKILL.md" ~/.claude/skills/periksa-makalah/
+cp -r skill/refrensi ~/.claude/skills/periksa-makalah/
 ```
 
 Untuk Claude.ai, buat satu ZIP per skill:
@@ -110,6 +127,7 @@ mkdir -p dist/cari-referensi dist/format-makalah dist/periksa-makalah
 cp "skill/cari referensi/SKILL.md" dist/cari-referensi/
 cp -r "skill/format makalah/." dist/format-makalah/
 cp "skill/periksa makalah/SKILL.md" dist/periksa-makalah/
+cp -r skill/refrensi dist/periksa-makalah/
 cd dist
 zip -r cari-referensi.zip cari-referensi
 zip -r format-makalah.zip format-makalah
@@ -117,7 +135,7 @@ zip -r periksa-makalah.zip periksa-makalah
 cd ..
 ```
 
-Skrip `buat-docx.mjs` memerlukan Node.js dan paket `docx`. Skrip menolak susunan bab yang tidak baku serta entri pustaka tanpa tahun, tanpa tautan, atau tidak dikutip.
+Skrip `buat-docx.mjs` memerlukan Node.js dan paket `docx`. Skrip menolak susunan bab yang tidak baku serta entri pustaka tanpa tahun, tanpa tautan, atau tidak dikutip, serta teks yang masih memuat penanda `[PERLU DATA]` atau `[PERLU RUJUKAN]`.
 
 ## Penggunaan
 
@@ -164,11 +182,11 @@ Latar belakang memuat 3–4 rujukan jurnal, dan setiap subbab Bab II memuat mini
 
 ## Menyesuaikan Universitas
 
-Logo bawaan adalah logo UMPRI. Untuk universitas lain, lampirkan logo Anda saat diminta, atau tambahkan berkasnya ke folder `assets/logo` pada skill yang dipasang.
+Logo bawaan adalah logo UMPRI. Untuk universitas lain, lampirkan logo Anda saat diminta, atau tambahkan berkasnya ke folder `logo` pada skill yang dipasang.
 
 ## Catatan
 
 - Selalu periksa kembali isi, sitasi, dan tautan sebelum makalah dikumpulkan.
 - Akses ke situs jurnal bergantung pada lingkungan tempat Claude dijalankan.
-- Contoh makalah belum disertakan di repositori. Untuk menyamakan tata letak, tambahkan contoh ke folder `assets/contoh` pada skill yang dipasang.
+- Contoh makalah belum disertakan di repositori. Untuk menyamakan tata letak, tambahkan contoh ke folder `skill/sample` pada skill yang dipasang.
 - Ikuti aturan dosen atau kampus mengenai penggunaan AI dalam tugas akademik.

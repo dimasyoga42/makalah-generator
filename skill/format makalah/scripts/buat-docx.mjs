@@ -24,6 +24,9 @@ const requireText = (value, field) => {
     .replace(/\s+/g, " ")
     .replace(/ ([,.;:!?])/g, "$1")
     .trim();
+  if (/\[PERLU (DATA|RUJUKAN)/i.test(cleaned)) {
+    throw new Error(`Kolom "${field}" masih memuat penanda data atau rujukan yang belum dilengkapi.`);
+  }
   if (cleaned.includes("**")) {
     throw new Error(`Kolom "${field}" tidak boleh memakai huruf tebal.`);
   }

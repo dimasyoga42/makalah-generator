@@ -10,7 +10,24 @@ description: Memeriksa makalah berbahasa Indonesia sebelum dikumpulkan, meliputi
 - Jangan mengubah isi atau pendapat penulis tanpa persetujuan.
 - Jangan menyatakan sebuah pemeriksaan lolos jika tidak dilakukan.
 
-## 2. Pemeriksaan
+## 2. Berkas Referensi
+
+Baca berkas berikut di folder `refrensi` sebelum memeriksa.
+
+| Berkas                        | Dipakai untuk                                      |
+| ----------------------------- | -------------------------------------------------- |
+| `refrensi/ejan-eyd.md`        | Ejaan, tanda baca, angka, satuan, dan huruf miring |
+| `refrensi/kata-baku.md`       | Kata baku dan peluluhan                            |
+| `refrensi/kalimat-efektif.md` | Struktur dan keefektifan kalimat                   |
+| `refrensi/singkatan.md`       | Singkatan dan akronim                              |
+| `refrensi/sitasi.md`          | Cara menyitir dan kutipan langsung                 |
+| `refrensi/pola-ai.md`         | Klise, kalke bahasa Inggris, dan klaim berlebihan  |
+
+- Gaya sitasi tetap APA, kecuali pengguna atau kampus menentukan lain.
+- Penanda `[PERLU DATA: ...]` dan `[PERLU RUJUKAN: ...]` harus dilengkapi bersama pengguna sebelum berkas akhir dibuat.
+- Berkas referensi menyebut `scripts/periksa.py` yang tidak tersedia, sehingga lakukan pemeriksaan secara manual.
+
+## 3. Pemeriksaan
 
 1. Sitasi: setiap sitasi ada di daftar pustaka, dan sebaliknya. Nama serta tahun sama persis.
 2. Sumber: buka tautan atau DOI, lalu cocokkan angka dan pernyataan dengan isinya.
@@ -25,9 +42,9 @@ description: Memeriksa makalah berbahasa Indonesia sebelum dikumpulkan, meliputi
 
 Makalah dinyatakan selesai hanya jika semua pemeriksaan berstatus Lolos, atau pengguna menyetujui kekurangan yang sudah disampaikan.
 
-## 3. Laporan
+## 4. Laporan
 
 | Bagian | Temuan | Saran perbaikan | Status |
-| --- | --- | --- | --- |
+| ------ | ------ | --------------- | ------ |
 
 Status berisi Lolos, Perlu diperbaiki, atau Belum dapat diperiksa. Perbaiki setelah pengguna menyetujui.
