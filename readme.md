@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo/UMPRI.png" alt="Logo UMPRI" width="140">
+  <img src="https://cdn.simpleicons.org/claude/D97757" alt="Logo Claude" width="140">
 </p>
 
 # Makalah Generator
