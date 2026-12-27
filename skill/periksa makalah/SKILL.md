@@ -14,14 +14,18 @@ description: Memeriksa makalah berbahasa Indonesia sebelum dikumpulkan, meliputi
 
 Baca berkas berikut di folder `refrensi` sebelum memeriksa.
 
-| Berkas                        | Dipakai untuk                                      |
-| ----------------------------- | -------------------------------------------------- |
-| `refrensi/ejan-eyd.md`        | Ejaan, tanda baca, angka, satuan, dan huruf miring |
-| `refrensi/kata-baku.md`       | Kata baku dan peluluhan                            |
-| `refrensi/kalimat-efektif.md` | Struktur dan keefektifan kalimat                   |
-| `refrensi/singkatan.md`       | Singkatan dan akronim                              |
-| `refrensi/sitasi.md`          | Cara menyitir dan kutipan langsung                 |
-| `refrensi/pola-ai.md`         | Klise, kalke bahasa Inggris, dan klaim berlebihan  |
+| Berkas                        | Dipakai untuk                                                                                                                                                                                                                               |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `refrensi/ejan-eyd.md`        | Ejaan, tanda baca, angka, satuan, dan huruf miring                                                                                                                                                                                          |
+| `refrensi/kata-baku.md`       | Kata baku dan peluluhan                                                                                                                                                                                                                     |
+| `refrensi/kalimat-efektif.md` | Struktur dan keefektifan kalimat                                                                                                                                                                                                            |
+| `refrensi/singkatan.md`       | Singkatan dan akronim                                                                                                                                                                                                                       |
+| `refrensi/sitasi.md`          | Cara menyitir dan kutipan langsung                                                                                                                                                                                                          |
+| `refrensi/pola-ai.md`         | Klise, kalke bahasa Inggris, dan klaim berlebihan                                                                                                                                                                                           |
+| `refrensi/argumentasi.md`     | sebagai pedoman untuk membangun argumen dalam karya ilmiah secara logis, kritis, dan sistematis                                                                                                                                             |
+| `refrensi/paragraf.md`        | sebagai pedoman untuk menyusun paragraf ilmiah yang sistematis, kohesif, koheren, dan efektif.                                                                                                                                              |
+| `refrensi/kohesi.md`          | sebagai pedoman untuk menjaga keterkaitan antarkalimat dalam tulisan akademik melalui penggunaan kata penghubung, kata rujukan, pengulangan istilah, dan pelesapan yang tepat agar paragraf menjadi padu, jelas, dan mudah dipahami.        |
+| `refrensi/koherensi.md`       | sebagai pedoman untuk memastikan hubungan gagasan antarkalimat, antarparagraf, dan antarbagian tulisan tersusun secara logis, sistematis, dan berkesinambungan sehingga pembahasan mudah dipahami serta memiliki alur penalaran yang jelas. |
 
 - Gaya sitasi tetap APA, kecuali pengguna atau kampus menentukan lain.
 - Penanda `[PERLU DATA: ...]` dan `[PERLU RUJUKAN: ...]` harus dilengkapi bersama pengguna sebelum berkas akhir dibuat.
