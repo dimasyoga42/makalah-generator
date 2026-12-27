@@ -44,11 +44,11 @@ makalah-generator/
         └── SKILL.md
 ```
 
-| Berkas                        | Keterangan                                                                                                        |
-| ----------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `SKILL.md`                    | Instruksi skill dengan rujukan folder `Logo` dan `buat makalh/semple`                                             |
-| `skill/buat makalah/SKILL.md` | Instruksi skill dengan rujukan folder `assets/logo` dan `assets/contoh`, dipakai pada panduan pemasangan di bawah |
-| `logo/UMPRI.png`              | Logo untuk halaman sampul                                                                                         |
+| Berkas                        | Keterangan                                                                                                |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `SKILL.md`                    | Instruksi skill dengan rujukan folder `Logo` dan `buat makalah/semple`                                    |
+| `skill/buat makalah/SKILL.md` | Instruksi skill dengan rujukan folder `logo` dan `skill/sample`, dipakai pada panduan pemasangan di bawah |
+| `logo/UMPRI.png`              | Logo untuk halaman sampul                                                                                 |
 
 ## Pemasangan
 
