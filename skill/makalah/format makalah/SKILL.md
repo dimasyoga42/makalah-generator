@@ -22,22 +22,22 @@ Skrip memerlukan Node.js dan paket `docx`. Jika belum ada, jalankan `npm install
 ## 2. Langkah Kerja
 
 1. Tulis isi makalah ke `makalah.json` di folder kerja.
-2. Salin `scripts/buat-docx.mjs` ke folder kerja.
+2. Salin `/skill/makalah/format makalah/scripts/buat-docx.mjs` ke folder kerja.
 3. Jalankan `node buat-docx.mjs makalah.json makalah.docx`.
 4. Buka hasilnya, lalu perbarui Daftar Isi (klik kanan, Update Field).
 
 ## 3. Struktur Data
 
-| Kunci | Isi |
-| --- | --- |
-| `judul` | Judul makalah |
-| `logo` | Lokasi berkas PNG logo, relatif terhadap `makalah.json` |
-| `sampul` | `nama`, `npm`, `mata_kuliah`, `dosen`, `program_studi`, `fakultas`, `universitas`, `tahun` |
-| `kata_pengantar` | Daftar paragraf |
-| `bab` | Daftar bab berisi `nomor`, `judul`, dan `subbab` |
-| `bab[].subbab` | Daftar berisi `judul` dan `isi` |
-| `isi` | Teks paragraf, atau `{ "poin": ["..."] }` |
-| `daftar_pustaka` | Daftar entri APA |
+| Kunci            | Isi                                                                                        |
+| ---------------- | ------------------------------------------------------------------------------------------ |
+| `judul`          | Judul makalah                                                                              |
+| `logo`           | Lokasi berkas PNG logo, relatif terhadap `makalah.json`                                    |
+| `sampul`         | `nama`, `npm`, `mata_kuliah`, `dosen`, `program_studi`, `fakultas`, `universitas`, `tahun` |
+| `kata_pengantar` | Daftar paragraf                                                                            |
+| `bab`            | Daftar bab berisi `nomor`, `judul`, dan `subbab`                                           |
+| `bab[].subbab`   | Daftar berisi `judul` dan `isi`                                                            |
+| `isi`            | Teks paragraf, atau `{ "poin": ["..."] }`                                                  |
+| `daftar_pustaka` | Daftar entri APA                                                                           |
 
 Skrip menolak berkas jika susunan bab tidak baku, entri pustaka tanpa tahun atau tautan, atau entri tidak dikutip dalam isi. Pemeriksaan sitasi ini hanya mencocokkan nama penulis pertama dan tahun, sehingga skill `periksa-makalah` tetap wajib dijalankan.
 

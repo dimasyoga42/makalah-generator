@@ -49,7 +49,7 @@ Gunakan bahasa baku, tanda baca yang tepat, dan struktur penulisan yang baik.
 
 ## 5. Struktur Makalah
 
-1. Sampul, dengan logo dari folder `assets/logo`. Jika universitas pengguna berbeda, minta logonya.
+1. Sampul, dengan logo dari folder `logo`. Jika universitas pengguna berbeda, minta logonya.
 2. Kata Pengantar
 3. Daftar Isi
 4. BAB I Pendahuluan
@@ -65,7 +65,7 @@ Gunakan bahasa baku, tanda baca yang tepat, dan struktur penulisan yang baik.
    - 3.2 Saran: berisi tindakan yang disarankan, bukan pengulangan kesimpulan.
 7. Daftar Pustaka: hanya referensi yang dikutip.
 
-Lihat contoh makalah di folder `assets/contoh` untuk menyamakan tata letak saja. Jika contoh berbeda dengan aturan di berkas ini, ikuti berkas ini. Jangan menyalin isi atau referensi dari contoh.
+Lihat contoh makalah di folder `/skill/semple` untuk menyamakan tata letak saja. Jika contoh berbeda dengan aturan di berkas ini, ikuti berkas ini. Jangan menyalin isi atau referensi dari contoh.
 
 ## 6. Pemeriksaan Akhir
 

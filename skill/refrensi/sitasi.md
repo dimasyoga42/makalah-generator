@@ -34,7 +34,7 @@ kecuali templat jurnal memakai bentuk Inggris.
 - Pakai verba pelapor yang sesuai: _mengukur, menemukan, mengusulkan, membantah, memperluas,
   mengkritik, merangkum_. "Mengatakan" dan "menyatakan" untuk semua sumber terasa datar.
 - Hindari deretan sumber yang masing-masing satu kalimat. Kelompokkan menurut temuan, lalu
-  tunjukkan perbedaannya. Lihat contoh tinjauan pustaka di `skill/pustaka`.
+  tunjukkan perbedaannya. Lihat contoh tinjauan pustaka di `/skill/pustaka`.
 - Jangan menulis "Menurut X mengatakan". Pilih salah satu: "Menurut X, …" atau "X mengatakan …".
 
 ## Kutipan langsung
