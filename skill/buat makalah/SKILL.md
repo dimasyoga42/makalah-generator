@@ -1,5 +1,7 @@
-name: Membuat Makalah
-description: untuk membuat makalah dengan rapih dan memiliki sumber yang valid
+---
+name: buat-makalah
+description: Menyusun makalah kuliah berbahasa Indonesia dengan referensi jurnal terverifikasi dan sitasi APA. Gunakan saat pengguna meminta dibuatkan atau dirapikan makalahnya.
+---
 
 ## Makalah
 
@@ -21,7 +23,7 @@ selalu baca format penulisan saat mengerjakan makalah
 
 | Font Family:           | time news romans                                                                                                                                                                                                                                                                                                                                            |
 | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Ukuran Font:           | - judul utama dan sub Bab: 14px<br>- isi: 12px                                                                                                                                                                                                                                                                                                              |
+| Ukuran Font:           | - judul utama dan sub Bab: 14pt<br>- isi: 12pt                                                                                                                                                                                                                                                                                                              |
 | Penulisan:             | - untuk penggunaan Bahasa asing Gunakan italic<br>- jarak spasi buat untuk isi 1.5<br>- jarak spasi judul tetap 1.0                                                                                                                                                                                                                                         |
 | Style Kutipan:         | - Gunakan style APA<br>- jika tidak diberikan berapa tahun nya gunakan refrensi 5 tahun terakhir<br>- boleh menggunakan kutipan secara langsung dan tidak langsung                                                                                                                                                                                          |
 | Refrensi Ahli          | - refrensi ahli minimal 3 dan boleh lebih<br>- bolehmenggunakan kutipan secara langsung dan tidak langsung                                                                                                                                                                                                                                                  |
