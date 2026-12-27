@@ -1,0 +1,133 @@
+<p align="center">
+  <img src="logo/UMPRI.png" alt="Logo UMPRI" width="140">
+</p>
+
+# Makalah Generator
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-Skill-D97757?logo=claude&logoColor=white" alt="Claude Skill">
+  <img src="https://img.shields.io/badge/Bahasa-Indonesia-CE1126" alt="Bahasa Indonesia">
+  <img src="https://img.shields.io/badge/Sitasi-APA-1F6FEB" alt="Sitasi APA">
+  <img src="https://img.shields.io/badge/Output-.docx-2B579A" alt="Output .docx">
+</p>
+
+<p align="center">
+  <a href="https://github.com/dimasyoga42/makalah-generator/commits/main"><img src="https://img.shields.io/github/last-commit/dimasyoga42/makalah-generator" alt="Commit terakhir"></a>
+  <a href="https://github.com/dimasyoga42/makalah-generator/stargazers"><img src="https://img.shields.io/github/stars/dimasyoga42/makalah-generator" alt="Jumlah bintang"></a>
+  <a href="https://github.com/dimasyoga42/makalah-generator/forks"><img src="https://img.shields.io/github/forks/dimasyoga42/makalah-generator" alt="Jumlah fork"></a>
+  <a href="https://github.com/dimasyoga42/makalah-generator/issues"><img src="https://img.shields.io/github/issues/dimasyoga42/makalah-generator" alt="Jumlah issue"></a>
+</p>
+
+Skill untuk Claude yang membantu menyusun makalah kuliah berbahasa Indonesia secara bertahap, dengan referensi jurnal yang dapat diverifikasi, sitasi gaya APA, dan hasil akhir berkas Word (.docx).
+
+Repositori ini berisi instruksi skill (`SKILL.md`), bukan aplikasi. Tidak ada dependensi yang perlu dipasang atau server yang perlu dijalankan.
+
+## Fitur
+
+- Penyusunan bertahap: judul, rumusan masalah, pilihan rancangan, rentang tahun referensi, dan data sampul.
+- 2–4 rancangan latar belakang dan rumusan masalah untuk dipilih.
+- Pencarian jurnal melalui Semantic Scholar dan Google Scholar, dengan pencarian lain sebagai cadangan.
+- Larangan membuat referensi, kutipan, atau data fiktif.
+- Izin pengguna diminta sebelum referensi web dipakai.
+- Sitasi dan daftar pustaka gaya APA, disertai tautan unduh, DOI, atau halaman resmi.
+- Pemeriksaan akhir untuk sitasi, data, tautan, format, dan nomor halaman.
+
+## Struktur Repositori
+
+```
+makalah-generator/
+├── SKILL.md
+├── logo/
+│   └── UMPRI.png
+└── skill/
+    └── buat makalah/
+        └── SKILL.md
+```
+
+| Berkas                        | Keterangan                                                                                                        |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `SKILL.md`                    | Instruksi skill dengan rujukan folder `Logo` dan `buat makalh/semple`                                             |
+| `skill/buat makalah/SKILL.md` | Instruksi skill dengan rujukan folder `assets/logo` dan `assets/contoh`, dipakai pada panduan pemasangan di bawah |
+| `logo/UMPRI.png`              | Logo untuk halaman sampul                                                                                         |
+
+## Pemasangan
+
+### Claude Code
+
+```bash
+git clone https://github.com/dimasyoga42/makalah-generator.git
+cd makalah-generator
+mkdir -p ~/.claude/skills/membuat-makalah/assets/logo
+cp "skill/buat makalah/SKILL.md" ~/.claude/skills/membuat-makalah/SKILL.md
+cp logo/UMPRI.png ~/.claude/skills/membuat-makalah/assets/logo/
+```
+
+Setelah itu, jalankan `claude` di folder kerja Anda.
+
+### Claude.ai
+
+Jalankan perintah berikut dari folder repositori:
+
+```bash
+mkdir -p dist/membuat-makalah/assets/logo
+cp "skill/buat makalah/SKILL.md" dist/membuat-makalah/SKILL.md
+cp logo/UMPRI.png dist/membuat-makalah/assets/logo/
+cd dist
+zip -r membuat-makalah.zip membuat-makalah
+```
+
+Unggah `dist/membuat-makalah.zip` melalui pengaturan skill di Claude.ai, lalu aktifkan. Pastikan fitur eksekusi kode aktif agar berkas .docx dapat dibuat. Langkah terbaru tersedia di [dokumentasi skill](https://claude.com/docs/skills/how-to).
+
+## Penggunaan
+
+Tulis permintaan seperti biasa. Nama skill tidak perlu disebut.
+
+```
+Buatkan makalah tentang pengaruh media sosial terhadap minat baca mahasiswa.
+```
+
+Claude kemudian menanyakan secara bertahap:
+
+1. Judul makalah.
+2. Jumlah dan arah rumusan masalah.
+3. Pilihan rancangan latar belakang dan rumusan masalah.
+4. Rentang tahun referensi (bawaan: 5 tahun terakhir).
+5. Nama, NPM, mata kuliah, dosen pengampu, program studi, fakultas, dan universitas.
+
+Setelah data lengkap, Claude mencari referensi, menyusun makalah, dan melakukan pemeriksaan akhir. Data sampul yang belum ada diisi dengan titik-titik.
+
+## Ketentuan Format
+
+| Bagian           | Ketentuan                                    |
+| ---------------- | -------------------------------------------- |
+| Kertas           | A4                                           |
+| Margin           | Kiri 4 cm, atas 4 cm, kanan 3 cm, bawah 3 cm |
+| Huruf            | Times New Roman                              |
+| Ukuran huruf     | Judul dan subbab 14 pt, isi 12 pt            |
+| Spasi            | Isi 1,5 dan judul 1,0                        |
+| Bahasa asing     | Ditulis miring                               |
+| Penomoran subbab | 1.1, 1.2, 2.1, dan seterusnya                |
+| Hasil akhir      | Berkas Word (.docx)                          |
+
+## Struktur Makalah
+
+1. Sampul
+2. Kata Pengantar
+3. Daftar Isi
+4. BAB I Pendahuluan: Latar Belakang, Rumusan Masalah, Tujuan Penulisan
+5. BAB II Pembahasan: satu subbab untuk setiap rumusan masalah
+6. BAB III Penutup: Kesimpulan dan Saran
+7. Daftar Pustaka
+
+Latar belakang memuat 3–4 rujukan jurnal, dan setiap subbab Bab II memuat minimal 3 referensi ahli.
+
+## Menyesuaikan Universitas
+
+Logo bawaan adalah logo UMPRI. Untuk universitas lain, lampirkan logo Anda saat diminta, atau tambahkan berkasnya ke folder `logo` pada skill yang dipasang.
+
+## Catatan
+
+- Selalu periksa kembali isi, sitasi, dan tautan sebelum makalah dikumpulkan.
+- Akses ke situs jurnal bergantung pada lingkungan tempat Claude dijalankan.
+- Contoh makalah belum disertakan di repositori. Untuk menyamakan tata letak, tambahkan contoh ke folder `skill/semple` pada skill yang dipasang.
+- Ikuti aturan dosen atau kampus mengenai penggunaan AI dalam tugas akademik.
