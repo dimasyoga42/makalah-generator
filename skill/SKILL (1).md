@@ -1,0 +1,33 @@
+---
+name: periksa-makalah
+description: Memeriksa makalah berbahasa Indonesia sebelum dikumpulkan, meliputi kesesuaian sitasi, kebenaran sumber, struktur, bahasa, dan format. Gunakan saat pengguna meminta makalah dicek, direvisi, atau dirapikan, dan setelah makalah selesai disusun.
+---
+
+# Periksa Makalah
+
+## 1. Aturan
+
+- Jangan mengubah isi atau pendapat penulis tanpa persetujuan.
+- Jangan menyatakan sebuah pemeriksaan lolos jika tidak dilakukan.
+
+## 2. Pemeriksaan
+
+1. Sitasi: setiap sitasi ada di daftar pustaka, dan sebaliknya. Nama serta tahun sama persis.
+2. Sumber: buka tautan atau DOI, lalu cocokkan angka dan pernyataan dengan isinya.
+3. Jumlah: latar belakang memuat 3–4 rujukan jurnal dan setiap subbab Bab II minimal 3 referensi.
+4. Alur: setiap rumusan masalah memiliki satu subbab pembahasan dan satu jawaban pada kesimpulan.
+5. Struktur: sampul, kata pengantar, daftar isi, Bab I, Bab II, Bab III, dan daftar pustaka lengkap.
+6. Bahasa: kata baku, ejaan, tanda baca, kalimat efektif, dan istilah asing ditulis miring.
+7. Format: A4, margin 4-4-3-3 cm, Times New Roman, ukuran 14 pt dan 12 pt, spasi 1,5, serta nomor halaman.
+
+8. Kerapihan: indentasi dan spasi seragam, tidak ada spasi ganda, halaman kosong, atau judul di akhir halaman.
+9. Konsistensi: istilah, penulisan nama, gaya sitasi, dan bentuk poin seragam di seluruh bab.
+
+Makalah dinyatakan selesai hanya jika semua pemeriksaan berstatus Lolos, atau pengguna menyetujui kekurangan yang sudah disampaikan.
+
+## 3. Laporan
+
+| Bagian | Temuan | Saran perbaikan | Status |
+| --- | --- | --- | --- |
+
+Status berisi Lolos, Perlu diperbaiki, atau Belum dapat diperiksa. Perbaiki setelah pengguna menyetujui.

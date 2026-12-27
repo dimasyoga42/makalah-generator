@@ -40,15 +40,23 @@ makalah-generator/
 ├── logo/
 │   └── UMPRI.png
 └── skill/
-    └── buat makalah/
+    ├── buat makalah/
+    │   └── SKILL.md
+    ├── cari referensi/
+    │   └── SKILL.md
+    ├── format makalah/
+    │   ├── SKILL.md
+    │   └── scripts/
+    │       └── buat-docx.mjs
+    └── periksa makalah/
         └── SKILL.md
 ```
 
-| Berkas                        | Keterangan                                                                                                |
-| ----------------------------- | --------------------------------------------------------------------------------------------------------- |
-| `SKILL.md`                    | Instruksi skill dengan rujukan folder `Logo` dan `buat makalah/semple`                                    |
-| `skill/buat makalah/SKILL.md` | Instruksi skill dengan rujukan folder `logo` dan `skill/sample`, dipakai pada panduan pemasangan di bawah |
-| `logo/UMPRI.png`              | Logo untuk halaman sampul                                                                                 |
+| Berkas                        | Keterangan                                                                                                        |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `SKILL.md`                    | Instruksi skill dengan rujukan folder `Logo` dan `buat makalh/semple`                                             |
+| `skill/buat makalah/SKILL.md` | Instruksi skill dengan rujukan folder `assets/logo` dan `assets/contoh`, dipakai pada panduan pemasangan di bawah |
+| `logo/UMPRI.png`              | Logo untuk halaman sampul                                                                                         |
 
 ## Pemasangan
 
@@ -77,6 +85,39 @@ zip -r membuat-makalah.zip membuat-makalah
 ```
 
 Unggah `dist/membuat-makalah.zip` melalui pengaturan skill di Claude.ai, lalu aktifkan. Pastikan fitur eksekusi kode aktif agar berkas .docx dapat dibuat. Langkah terbaru tersedia di [dokumentasi skill](https://claude.com/docs/skills/how-to).
+
+## Skill Tambahan
+
+| Skill             | Fungsi                                                    |
+| ----------------- | --------------------------------------------------------- |
+| `cari-referensi`  | Mencari, memverifikasi, dan mencatat referensi jurnal     |
+| `format-makalah`  | Membuat berkas .docx berformat baku melalui skrip Node.js |
+| `periksa-makalah` | Memeriksa sitasi, sumber, struktur, bahasa, dan format    |
+
+Pasang di Claude Code dari folder repositori:
+
+```bash
+mkdir -p ~/.claude/skills/cari-referensi ~/.claude/skills/format-makalah ~/.claude/skills/periksa-makalah
+cp "skill/cari referensi/SKILL.md" ~/.claude/skills/cari-referensi/
+cp -r "skill/format makalah/." ~/.claude/skills/format-makalah/
+cp "skill/periksa makalah/SKILL.md" ~/.claude/skills/periksa-makalah/
+```
+
+Untuk Claude.ai, buat satu ZIP per skill:
+
+```bash
+mkdir -p dist/cari-referensi dist/format-makalah dist/periksa-makalah
+cp "skill/cari referensi/SKILL.md" dist/cari-referensi/
+cp -r "skill/format makalah/." dist/format-makalah/
+cp "skill/periksa makalah/SKILL.md" dist/periksa-makalah/
+cd dist
+zip -r cari-referensi.zip cari-referensi
+zip -r format-makalah.zip format-makalah
+zip -r periksa-makalah.zip periksa-makalah
+cd ..
+```
+
+Skrip `buat-docx.mjs` memerlukan Node.js dan paket `docx`. Skrip menolak susunan bab yang tidak baku serta entri pustaka tanpa tahun, tanpa tautan, atau tidak dikutip.
 
 ## Penggunaan
 
@@ -123,11 +164,11 @@ Latar belakang memuat 3–4 rujukan jurnal, dan setiap subbab Bab II memuat mini
 
 ## Menyesuaikan Universitas
 
-Logo bawaan adalah logo UMPRI. Untuk universitas lain, lampirkan logo Anda saat diminta, atau tambahkan berkasnya ke folder `logo` pada skill yang dipasang.
+Logo bawaan adalah logo UMPRI. Untuk universitas lain, lampirkan logo Anda saat diminta, atau tambahkan berkasnya ke folder `assets/logo` pada skill yang dipasang.
 
 ## Catatan
 
 - Selalu periksa kembali isi, sitasi, dan tautan sebelum makalah dikumpulkan.
 - Akses ke situs jurnal bergantung pada lingkungan tempat Claude dijalankan.
-- Contoh makalah belum disertakan di repositori. Untuk menyamakan tata letak, tambahkan contoh ke folder `skill/semple` pada skill yang dipasang.
+- Contoh makalah belum disertakan di repositori. Untuk menyamakan tata letak, tambahkan contoh ke folder `assets/contoh` pada skill yang dipasang.
 - Ikuti aturan dosen atau kampus mengenai penggunaan AI dalam tugas akademik.
