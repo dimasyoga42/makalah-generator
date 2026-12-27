@@ -65,14 +65,18 @@ makalah-generator/
 
 Dipakai oleh skill `periksa-makalah`.
 
-| Berkas                                                    | Isi                                      |
-| --------------------------------------------------------- | ---------------------------------------- |
-| [`ejan-eyd.md`](skill/refrensi/ejan-eyd.md)               | Kaidah EYD V yang sering keliru          |
-| [`kata-baku.md`](skill/refrensi/kata-baku.md)             | Kata baku menurut KBBI                   |
-| [`kalimat-efektif.md`](skill/refrensi/kalimat-efektif.md) | Penyusunan kalimat efektif               |
-| [`singkatan.md`](skill/refrensi/singkatan.md)             | Singkatan dan akronim                    |
-| [`sitasi.md`](skill/refrensi/sitasi.md)                   | Rujukan dan cara menyitir                |
-| [`pola-ai.md`](skill/refrensi/pola-ai.md)                 | Pola tulisan AI dan kalke bahasa Inggris |
+| Berkas                        | Dipakai untuk                                                                                                                                                                                                                               |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `refrensi/ejan-eyd.md`        | Ejaan, tanda baca, angka, satuan, dan huruf miring                                                                                                                                                                                          |
+| `refrensi/kata-baku.md`       | Kata baku dan peluluhan                                                                                                                                                                                                                     |
+| `refrensi/kalimat-efektif.md` | Struktur dan keefektifan kalimat                                                                                                                                                                                                            |
+| `refrensi/singkatan.md`       | Singkatan dan akronim                                                                                                                                                                                                                       |
+| `refrensi/sitasi.md`          | Cara menyitir dan kutipan langsung                                                                                                                                                                                                          |
+| `refrensi/pola-ai.md`         | Klise, kalke bahasa Inggris, dan klaim berlebihan                                                                                                                                                                                           |
+| `refrensi/argumentasi.md`     | sebagai pedoman untuk membangun argumen dalam karya ilmiah secara logis, kritis, dan sistematis                                                                                                                                             |
+| `refrensi/paragraf.md`        | sebagai pedoman untuk menyusun paragraf ilmiah yang sistematis, kohesif, koheren, dan efektif.                                                                                                                                              |
+| `refrensi/kohesi.md`          | sebagai pedoman untuk menjaga keterkaitan antarkalimat dalam tulisan akademik melalui penggunaan kata penghubung, kata rujukan, pengulangan istilah, dan pelesapan yang tepat agar paragraf menjadi padu, jelas, dan mudah dipahami.        |
+| `refrensi/koherensi.md`       | sebagai pedoman untuk memastikan hubungan gagasan antarkalimat, antarparagraf, dan antarbagian tulisan tersusun secara logis, sistematis, dan berkesinambungan sehingga pembahasan mudah dipahami serta memiliki alur penalaran yang jelas. |
 
 ## Pemasangan
 
